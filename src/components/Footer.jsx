@@ -1,0 +1,24 @@
+import React from 'react'
+
+const Footer = () => {
+  return (
+    <footer className="bg-black text-white py-6 stickey bottom-0 w-full">
+      <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+        <p className="text-sm">&copy; {new Date().getFullYear()} Aroma Spa. All rights reserved.</p>
+        <div className="flex space-x-6 mt-4 md:mt-0">
+          <a href="/privacy" className="hover:underline">
+            Privacy Policy
+          </a>
+          <a href="/terms" className="hover:underline">
+            Terms of Service
+          </a>
+          <a href="/contact" className="hover:underline">
+            Contact
+          </a>
+        </div>
+      </div>
+    </footer>
+  )
+}
+
+export default Footer
